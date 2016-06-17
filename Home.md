@@ -1,0 +1,1 @@
+Welcome to the wiki for Ryplinn's fork of nightgamesmod!
