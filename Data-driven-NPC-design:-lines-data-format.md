@@ -34,6 +34,30 @@ The downside, if it is one, of using StringTemplate is that you can't do things 
 
 With StringTemplate, the above scene could be written like this (I think; haven't tried it yet):
 
-template = "$opponent.name$ leans over you as $opponent.pronoun$ grinds $opponent.possessive$ hips against yours. <i>\"You're going to come for me, aren't you?\"</i> she purrs into your ear. You shake your head; no way you could live it down if you came while you had something in your ass. $opponent.name$ frowns and gives your ass a firm slap. <i>\"No reach around for you then,\"</i> she snaps. <i>\"We'll just do this the old fashion way.\"</i> She renews her assault on your poor ass and you feel your will slipping. Another solid slap to ass sends you into a shuddering orgasm. $opponent.name$'s triumphant laughter rings in your head as the shame makes you flush bright read.<p>Pulling $opponent.possessive$ $if(opponent.dick)$$opponent.body.cock.describe()$$else$strapon$endif$ from your ass with a wet slurp $opponent.name$ flips you over $if(!opponent.dick)$ and removes the strapon$endif$.$if(opponent.pussy)$ $opponent.pronoun$ then squats down and $if(player.dick)$lines your cock up with $opponent.possessive$ now soaked pussy$elseif$grinds $opponent.possessive$ now soaked pussy against yours$else$grinds $opponent.possessive$ now soaked pussy against your crotch$endif$, <i>\"Do a good enough job and I might not tell my friends how you came like a whore while I fucked your ass.\"</i> $opponent.pronoun$ gloats with a smug grin on $opponent.possessive$ face. Appalled at the idea that $opponent.pronoun$ might share that information with anyone, you strengthen your resolve to fuck the $opponent.gendernoun$ above you.<p>Several minutes later, you are breathing hard. $opponent.name$ sits not far from you, face flush with pleasure. You smile internally as you sit, trying to catch your breath. No way $opponent.pronoun$ could have been disappointed with that performance. You can only gape as you look up to see $opponent.name is gone along with your clothes. You sigh as you stand and ready yourself to move on. You wouldn't put it past $opponent.name$ to tell $opponent.possessive$ girlfriends regardless of how well you performed, you just hope that's as far as it goes.$endif$"
+    template = "$opponent.name$ leans over you as $opponent.pronoun$ grinds $opponent.possessive$ hips against yours.
+    <i>\"You're going to come for me, aren't you?\"</i> she purrs into your ear. You shake your head; no way you
+    could live it down if you came while you had something in your ass. $opponent.name$ frowns and gives your ass a
+    firm slap. <i>\"No reach around for you then,\"</i> she snaps. <i>\"We'll just do this the old fashion way.\"</i>
+    She renews her assault on your poor ass and you feel your will slipping. Another solid slap to ass sends you into
+    a shuddering orgasm. $opponent.name$'s triumphant laughter rings in your head as the shame makes you flush bright
+    read.
+    
+    <p>Pulling $opponent.possessive$ $if(opponent.dick)$$opponent.body.cock.describe()$$else$strapon$endif$
+    from your ass with a wet slurp $opponent.name$ flips you over $if(!opponent.dick)$ and removes the strapon$endif$.
+    $if(opponent.pussy)$ $opponent.pronoun$ then squats down and
+    $if(player.dick)$lines your cock up with $opponent.possessive$ now soaked pussy
+    $elseif$grinds $opponent.possessive$ now soaked pussy against yours
+    $else$grinds $opponent.possessive$ now soaked pussy against your crotch$endif$,
+    <i>\"Do a good enough job and I might not tell my friends how you came like a whore while I fucked your ass.\"</i>
+    $opponent.pronoun$ gloats with a smug grin on $opponent.possessive$ face. Appalled at the idea that
+    $opponent.pronoun$ might share that information with anyone, you strengthen your resolve to fuck the
+    $opponent.gendernoun$ above you.
+    
+    <p>Several minutes later, you are breathing hard. $opponent.name$ sits not far
+    from you, face flush with pleasure. You smile internally as you sit, trying to catch your breath. No way
+    $opponent.pronoun$ could have been disappointed with that performance. You can only gape as you look up to see
+    $opponent.name is gone along with your clothes. You sigh as you stand and ready yourself to move on. You wouldn't
+    put it past $opponent.name$ to tell $opponent.possessive$ girlfriends regardless of how well you performed, you
+    just hope that's as far as it goes.$endif$"
 
-This is a bit less readable than before, but it handles cases where Angel might have a different name, gender, or body parts (Angelo).
+This is about as readable as before, and it handles cases where Angel might have a different name, gender, or body parts (Angelo).
