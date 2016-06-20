@@ -10,3 +10,6 @@ Loading Requirements
 * There seem to be two types of requirements: Regular requirements, which interact with game systems, and metarequirements, which interact with other requirements.
 * Example regular requirements: AnalRequirement, TraitRequirement, LevelRequirement.
 * Example metarequirements: AndRequirement, OrRequirement, NotRequirement, ReverseRequirement.
+* Metarequirements are constructed with either one Requirement or a list of Requirements.
+* Regular requirements are constructed with zero or more non-Requirement parameters.
+* Regular requirements should be able to be constructed with one or more Strings or Floats, which would allow easier conversion from loaded JSON objects.
