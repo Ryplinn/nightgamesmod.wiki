@@ -13,3 +13,21 @@ Loading Requirements
 * Metarequirements are constructed with either one Requirement or a list of Requirements.
 * Regular requirements are constructed with zero or more non-Requirement parameters.
 * Regular requirements should be able to be constructed with one or more Strings or Floats, which would allow easier conversion from loaded JSON objects.
+
+Trait Effects
+* Traits have effects
+* Effects include: 
+  * granting body parts
+  * increasing or decreasing pleasure or stamina damage dealt
+  * increasing or decreasing pleasure or stamina damage taken
+  * unlocking or restricting skills
+  * making semen drain the opponent's willpower
+  * making moves cause status effects
+  * increasing resistance to status effects
+
+Gaining Traits
+* Some traits are gained on levelup
+* Some traits come along with a purchase from the body shop
+* Some traits are learned from other characters
+* Some traits are gained from clothing (strapped)
+* Some traits are chosen at game creation
