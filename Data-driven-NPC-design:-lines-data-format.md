@@ -21,10 +21,10 @@ Some of this is covered by requirements. Selecting this scene could be done like
 
     "requirements": {
       "reverse": {
-        "anal": "",
-        "bodypart": "cock"
+        "anal": {},
+        "bodypart": {"type": "cock"}
       },
-      "bodypart": "cock"
+      "bodypart": {"type": "cock"}
     }
 However, with the current system you would need to duplicate most of the text for every minor variant of a scene. It would be good to have a way to specify variants within the text.
 
