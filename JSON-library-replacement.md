@@ -1,0 +1,7 @@
+The json-simple library is not really correct: According to json.org, JSONObjects and JSONArrays should be subtypes of JSONValues, but json-simple provides no way to easily convert from JSONValue to JSONObject.
+
+Alternatives:
+* Built-in JSON libraries
+* GSON: https://github.com/google/gson
+* org.json: https://github.com/stleary/JSON-java
+* Jackson: https://github.com/FasterXML/jackson-databind/
