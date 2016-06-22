@@ -31,3 +31,8 @@ Gaining Traits
 * Some traits are learned from other characters
 * Some traits are gained from clothing (strapped)
 * Some traits are chosen at game creation
+
+Losing traits
+* Some traits are lost when clothing is removed (strapped)
+* Some traits can be removed with another purchase from the body shop
+* Can traits be lost if levels are lost? Can levels be lost? (character.dong())
