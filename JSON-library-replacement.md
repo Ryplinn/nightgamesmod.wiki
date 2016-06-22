@@ -5,3 +5,5 @@ Alternatives:
 * GSON: https://github.com/google/gson
 * org.json: https://github.com/stleary/JSON-java
 * Jackson: https://github.com/FasterXML/jackson-databind/
+
+I think all of these can also replace the json-io library, which is only used for writing save files.
