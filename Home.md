@@ -1,1 +1,1 @@
-Welcome to the wiki for Ryplinn's fork of nightgamesmod!
+Welcome to the wiki for Ryplinn's fork of nightgamesmod! This is where I put notes and documents relating to changes I make.
