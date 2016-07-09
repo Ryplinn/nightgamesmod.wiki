@@ -8,3 +8,5 @@ Alternatives:
 * JSON-P: https://jsonp.java.net/
 
 I think all of these can also replace the json-io library, which is only used for writing save files.
+
+GSON and Jackson seem to be the most well-regarded libraries, with Jackson being a bit faster and GSON having a nicer API. Reading, writing, and processing JSON doesn't seem to be a task requiring high throughput for us, so I'm going with GSON.
