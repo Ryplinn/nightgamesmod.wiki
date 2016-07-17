@@ -1,4 +1,4 @@
-The json-simple library is not really correct: According to json.org, JSONObjects and JSONArrays should be subtypes of JSONValues, but json-simple provides no way to easily convert from JSONValue to JSONObject.
+The json-simple library is not really correct: According to json.org, `JSONObject`s and `JSONArray`s should be subtypes of `JSONValue`s, but json-simple provides no way to easily convert from `JSONValue` to `JSONObject`.
 
 Alternatives:
 * Built-in JSON libraries
@@ -10,3 +10,5 @@ Alternatives:
 I think all of these can also replace the json-io library, which is only used for writing save files.
 
 GSON and Jackson seem to be the most well-regarded libraries, with Jackson being a bit faster and GSON having a nicer API. Reading, writing, and processing JSON doesn't seem to be a task requiring high throughput for us, so I'm going with GSON.
+
+GSON's `Gson.fromJson()` method can replace a lot of our manual deserialization and is highly customizable.
