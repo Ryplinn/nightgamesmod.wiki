@@ -1,4 +1,4 @@
-The json-simple library is not really correct: According to json.org, `JSONObject`s and `JSONArray`s should be subtypes of `JSONValue`s, but json-simple provides no way to easily convert from `JSONValue` to `JSONObject`.
+The json-simple library is not really correct: According to [json.org](http://json.org), `JSONObject`s and `JSONArray`s should be subtypes of `JSONValue`s, but json-simple provides no way to easily convert from `JSONValue` to `JSONObject`.
 
 Alternatives:
 * Built-in JSON libraries
