@@ -1,5 +1,7 @@
 Notes: Centralizing Traits
 
+The goal is to have all effects of a Trait defined in one location (probably the definition of the trait). Currently, they're spread out through the codebase.
+
 * Traits have requirements.
 * The Requirements classes look very useful and deserve a place at the code root of nightgamesmod.
 * Deserializing requirements (e.g., reading them from an NPC .json file) is currently done by the JSONSourceNPCDataLoader class, and specifies load procedures for every requirement class (and misses some).
@@ -36,3 +38,19 @@ Losing traits
 * Some traits are lost when clothing is removed (strapped)
 * Some traits can be removed with another purchase from the body shop
 * Can traits be lost if levels are lost? Can levels be lost? (character.dong())
+
+In nightgamesmod, there are things that happen (call 'em events) and things that change how things happen (not necessarily traits, but we'll call them that for now).
+Events:
+* perform an action in combat
+* take stamina damage
+* match begins
+* purchase an item
+* level up
+
+Trait effects:
+* increase arousal damage given by a specific body part
+* decrease willpower loss on orgasm
+* unlock ability use (e.g., Trait.fearless unlocks Bluff)
+* prevent transformations
+* increase xp gain
+* boost effects from daytime actions
