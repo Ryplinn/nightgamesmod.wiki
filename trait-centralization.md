@@ -9,7 +9,7 @@ The goal is to have all effects of a Trait defined in one location (probably the
 * There's probably a way to algorithmically do loading.
 
 Loading Requirements
-* There seem to be two types of requirements: Regular requirements, which interact with game systems, and metarequirements, which interact with other requirements.
+* There are two types of requirements: Regular requirements, which interact with game systems, and metarequirements, which interact with other requirements.
 * Example regular requirements: AnalRequirement, TraitRequirement, LevelRequirement.
 * Example metarequirements: AndRequirement, OrRequirement, NotRequirement, ReverseRequirement.
 * Metarequirements are constructed with either one Requirement or a list of Requirements.
