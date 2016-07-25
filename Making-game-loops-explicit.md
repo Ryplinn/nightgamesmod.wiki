@@ -13,4 +13,4 @@ A day of nightgames follows this loop:
     do daytime activities
     daytime ends
 
-The multithreaded nature of the Swing GUI we use encourages the use of implicit blocking code whenever we want to wait for user input, with constructs like this:
+This loop is not spelled out anywhere. It is implicitly defined via a series of chained methods, some of which are asynchronously invoked by JButton ActionListeners.
