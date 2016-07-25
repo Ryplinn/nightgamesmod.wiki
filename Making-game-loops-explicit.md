@@ -18,7 +18,7 @@ This loop is not spelled out anywhere. It is implicitly defined via a series of 
     // Nighttime
     something calls setUpMatch() // makes a button then exits (implicit blocking)
     click button -> startMatch()
-    oneMatchTurn() // adds buttons for player action options then exits
+    startMatch() calls oneMatchTurn() // adds buttons for player action options then exits
     click an action -> { somethingHappens(); // This is where moves, combat, etc. happen.
                                              // Combat has its own implicit loop analogous to this one.
                          resume() }
@@ -36,3 +36,15 @@ This loop is not spelled out anywhere. It is implicitly defined via a series of 
     // This cycles until day time runs out
     doOneDaytimeThing() instead calls endDay()
     endDay() calls setUpMatch()
+
+During just the Nighttime phase, execution context passes from `Global` to `Prematch` to `GUI`(implicitly) to `Match` back to `GUI`(implicitly, with a detour in `Character`) to some implementation of `Action` to `Match`(implicit loop repeat) and finally back to `GUI`(implicitly) then to `Global`.
+
+Phew! What a mouthful!
+
+Having the main gameplay loop's definition smeared out over most of the code base makes it difficult to know where state is needed, which leads to passing state via global variables, which leads to "spooky action at a distance", like reloading a game making the game clock display stuck. In this case, it also makes it hard to analyze behavior in a debugger, since different parts of the loop are executed on different threads, which obfuscates stack traces. Behavior that's difficult to analyze is also difficult to change, so it can be hard to tell where behavior of new features (e.g., addictions) should go.
+
+I aim to make the loop explicitly represented in code:
+
+    loop {
+        
+    }
