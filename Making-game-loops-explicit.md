@@ -66,7 +66,7 @@ I aim to make the loop explicitly represented in code:
 Keen eyes will notice that this loop will not wait for user input, preventing the player from playing the game. To solve this, I intend to create a BlockingPrompt class, which defines an object with a block() method that calls Object.wait() on the current thread, and an unblock() method (callable on a button click) that wakes and completes the block() method. This gives a target for Actionlisteners, and something that can be invoked and waited on in the middle of a loop.
 
     class BlockingPrompt {
-      boolean blocked = true;
+      private boolean blocked = true;
       
       public synchronized void block() {
         while (blocked) {
