@@ -63,6 +63,24 @@ I aim to make the loop explicitly represented in code:
         // back to the top, without needing to chain methods all over the place
     }
 
-Keen eyes will notice that this loop will not wait for user input, preventing the player from playing the game.
+Keen eyes will notice that this loop will not wait for user input, preventing the player from playing the game. To solve this, I intend to create a BlockingPrompt class, which defines an object with a block() method that calls Object.wait() on the current thread, and an unblock() method (callable on a button click) that wakes and completes the block() method. This gives a target for Actionlisteners, and something that can be invoked and waited on in the middle of a loop.
 
-TODO: talk about blockingprompts (or futureprompts or whatever)
+    class BlockingPrompt {
+      boolean blocked = true;
+      
+      public synchronized void block() {
+        while (blocked) {
+          try {
+            wait();
+          } catch (InterruptedException e) {
+            // just continue
+          }
+        }
+
+      public synchronized void unblock() {
+        blocked = false;
+        notifyAll();
+      }
+    }
+
+There may be an existing abstraction that does this, as it seems like a reasonable use case, but I haven't been able to find one.
