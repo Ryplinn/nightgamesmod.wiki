@@ -82,5 +82,3 @@ Keen eyes will notice that this loop will not wait for user input, preventing th
         notifyAll();
       }
     }
-
-There may be an existing abstraction that does this, as it seems like a reasonable use case, but I haven't been able to find one.
